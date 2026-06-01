@@ -1,0 +1,36 @@
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python artifacts
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# IDEs & System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test & cache folders
+.pytest_cache/
+.ipynb_checkpoints/
+**/combined_output.xlsx
+**/FinancialServicesEntities.rdf
+
+# Large Data Files (to prevent push failures)
+**/data/processed/home_credit_future_dpd_labels.csv
+**/data/processed/master_ews_fibo.csv
+**/data/processed/home_credit_future_dpd_labels.parquet
+
+# Machine Learning Model PKL Files
+**/*.pkl

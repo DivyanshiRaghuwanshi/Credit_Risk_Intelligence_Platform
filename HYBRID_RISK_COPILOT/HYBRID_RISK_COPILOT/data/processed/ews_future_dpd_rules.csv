@@ -1,0 +1,8 @@
+where_clause,sample_n,positive_rate,lift_vs_base,rule_name
+"""past_dpd_std"" > 0.144338 AND ""dpd_at_obs"" > 0.5 AND ""dpd_at_obs"" <= 86 AND ""past_dpd_max"" > 6.5",422,0.9970312662363903,2061.1568718006884,EWS_rule_1
+"""past_dpd_std"" <= 0.144338 AND ""past_obs_months"" > 11.5 AND ""inst_count"" <= 15.5 AND ""inst_paid_ratio_mean"" <= 0.999999",464,0.9903704690968181,2047.3870450552104,EWS_rule_2
+"""past_dpd_std"" <= 0.144338 AND ""past_obs_months"" <= 11.5 AND ""prev_down_payment_mean"" > 0.35336 AND ""buro_credit_sum_total"" <= 91127.2",200,0.9542787286063571,1972.7748022436363,EWS_rule_3
+"""past_dpd_std"" > 0.144338 AND ""dpd_at_obs"" <= 0.5 AND ""inst_delay_max"" > 28.5 AND ""buro_credit_sum_total"" > 960374",1379,0.9234136098816056,1908.9675238634793,EWS_rule_4
+"""past_dpd_std"" > 0.144338 AND ""dpd_at_obs"" > 0.5 AND ""dpd_at_obs"" <= 86 AND ""past_dpd_max"" <= 6.5",741,0.9181309095186136,1898.046628477774,EWS_rule_5
+"""past_dpd_std"" <= 0.144338 AND ""past_obs_months"" > 11.5 AND ""inst_count"" > 15.5 AND ""prev_days_decision_mean"" <= -1661.92",7127,0.7770328436676704,1606.355426932742,EWS_rule_6
+"""past_dpd_std"" <= 0.144338 AND ""past_obs_months"" <= 11.5 AND ""prev_down_payment_mean"" <= 0.35336 AND ""inst_delay_max"" > 132.5",2036,0.5038151516020695,1041.5340992884194,EWS_rule_7

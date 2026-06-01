@@ -1,0 +1,19 @@
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Environment
+.env
+.ipynb_checkpoints/
+services/api/logs/
+
+# Logs and temporary files
+services/api/logs/
+.pytest_cache/
+
+# Virtual env
+venv/
+env/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
